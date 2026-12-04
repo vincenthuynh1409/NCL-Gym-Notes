@@ -31,7 +31,7 @@ To find a specific set of notes, simply open the corresponding markdown file top
 | **6** | Network Traffic Analysis | [View Notes](https://github.com/vincenthuynh1409/NCL-Gym-Notes/blob/main/6\)%20Network%20Traffic%20Analysis.md) |
 | **7** | Scanning & Reconnaissance | [View Notes](https://github.com/vincenthuynh1409/NCL-Gym-Notes/blob/main/7\)%20Scanning%20%26%20Reconnaissance.md) |
 | **8** | Web Application Exploitation | [View Notes](https://github.com/vincenthuynh1409/NCL-Gym-Notes/blob/main/8\)%20Web%20Application%20Exploitation.md) |
-| **9** | Enumeration & Exploitation | 🚧 Coming Soon |
+| **9** | Enumeration & Exploitation | Working… |
 - - - 
 
 That's pretty much it, happy hacking and reading! :p
